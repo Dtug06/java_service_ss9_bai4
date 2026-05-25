@@ -1,0 +1,11 @@
+| Tiêu chí      | Dev                                         | Prod                                |
+| ------------- | ------------------------------------------- | ----------------------------------- |
+| Mục đích      | Phát triển, test chức năng                  | Vận hành thực tế cho người dùng     |
+| Ưu tiên       | Tiện debug, dễ sửa lỗi                      | Ổn định, bảo mật, hiệu năng         |
+| Logging       | Log chi tiết để tìm lỗi                     | Log vừa đủ, tránh lộ thông tin      |
+| Database      | Có thể dùng dữ liệu giả, reset thường xuyên | Dữ liệu thật, cần an toàn tuyệt đối |
+| Security      | Có thể nới lỏng để dev nhanh                | Bảo mật nghiêm ngặt                 |
+| Hiệu năng     | Không quá quan trọng                        | Tối ưu tốc độ và tài nguyên         |
+| Debug mode    | Thường bật                                  | Luôn tắt                            |
+| Error message | Hiển thị stack trace đầy đủ                 | Chỉ trả thông báo chung             |
+| Deployment    | Thay đổi liên tục                           | Kiểm soát chặt chẽ                  |
